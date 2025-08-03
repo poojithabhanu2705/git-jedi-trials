@@ -1,0 +1,1 @@
+My name is Meesala Poojitha Bhanu. I love dancing and recently developed a passion in exploring different technologies. I haven't watched Pokemon. My favorite cartoon is Shinchan . I love it because it is light-hearted.
